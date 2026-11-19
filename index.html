@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#263c32">
+<title>واژه‌نامه ندوشن | گنجینه واژگان</title>
+<style>
+:root{--green:#263c32;--green2:#385747;--gold:#c49a52;--cream:#f6f0e4;--paper:#fffdf8;--ink:#292b25;--muted:#77776d;--line:#e6ddcc;--red:#9d4d3d}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}
+header{background:linear-gradient(130deg,#20372d,#3b5a45);color:#fff;padding:28px 20px 34px;border-bottom:5px solid var(--gold)}
+.wrap{max-width:1060px;margin:auto;padding:0 18px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:13px}.mark{width:52px;height:52px;border:1px solid #d8b879;border-radius:50%;display:grid;place-items:center;color:#e8c989;font-size:26px}
+h1{font-size:clamp(25px,4vw,37px);margin:0}.tag{color:#e7d7b7;margin:2px 0 0;font-size:14px}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,.btn{border:0;border-radius:10px;padding:10px 15px;font:inherit;cursor:pointer}
+.navbtn{background:#ffffff17;color:white;border:1px solid #ffffff35}.navbtn.active,.navbtn:hover{background:var(--gold);color:#1e2c24}
+.hero{text-align:center;padding:32px 0 5px}.hero h2{margin:0 0 4px;font-size:25px}.hero p{margin:0;color:#e8e1d2}
+.searchbox{display:flex;gap:9px;max-width:720px;margin:22px auto 0;background:#fff;padding:8px;border-radius:14px;box-shadow:0 10px 28px #17271e30}
+.searchbox input{flex:1;min-width:0;border:0;outline:0;padding:10px 13px;font:inherit;font-size:16px}
+.primary{background:var(--gold);color:#17251d;font-weight:bold}.secondary{background:#eae2d3;color:var(--green)}.danger{background:#f4e3df;color:var(--red)}
+main{padding:28px 0 60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}.stat strong{display:block;color:var(--green);font-size:24px}.stat span{font-size:13px;color:var(--muted)}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 14px}.toolbar h3{margin:0;font-size:20px}
+select,input,textarea{font:inherit;border:1px solid var(--line);border-radius:9px;padding:10px;background:white;color:var(--ink);max-width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:13px}
+.word{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:17px;cursor:pointer;transition:.15s;position:relative}
+.word:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 22px #463a2410}
+.word h4{font-size:21px;color:var(--green);margin:0 0 5px}.meaning{margin:0;color:#494a42}.meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.chip{font-size:11px;background:#eee8da;color:#66583e;border-radius:20px;padding:2px 9px}
+.empty{grid-column:1/-1;text-align:center;background:var(--paper);padding:35px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+.panel{display:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}.panel.show{display:block}.panel h3{margin-top:0;color:var(--green)}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:13px;color:var(--muted)}
+textarea{min-height:85px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.notice{font-size:13px;color:var(--muted);background:#f2ecdf;border-radius:10px;padding:11px 13px;margin:14px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px;border-top:1px solid var(--line)}
+.modal{display:none;position:fixed;inset:0;background:#101a16a8;z-index:5;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.modalbox{background:var(--paper);border-radius:16px;padding:24px;max-width:560px;width:100%;max-height:85vh;overflow:auto}.modalbox h2{color:var(--green);margin-top:0}.close{float:left;background:#eee8da}
+@media(max-width:600px){.stats{gap:7px}.stat{padding:10px 5px}.stat strong{font-size:20px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.searchbox{flex-direction:column}.searchbox button{width:100%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><div class="mark">ن</div><div><h1>واژه‌نامه ندوشن</h1><p class="tag">گنجینه واژگان و گویش مردم ندوشن</p></div></div>
+   <nav><button class="navbtn active" id="homeBtn">واژه‌ها</button><button class="navbtn" id="addBtn">افزودن واژه</button><button class="navbtn" id="manageBtn">مدیریت و پشتیبان‌گیری</button></nav>
+  </div>
+  <div class="hero"><h2>واژه‌ای از دل فرهنگ ندوشن</h2><p>جست‌وجو، ثبت و نگهداری واژگان گویش ندوشنی</p>
+   <div class="searchbox"><input id="search" placeholder="واژه یا معنی را جست‌وجو کن..." aria-label="جست‌وجوی واژه"><button class="primary" id="searchBtn">جست‌وجو</button></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="stats">
+  <div class="stat"><strong id="count">۰</strong><span>واژه ثبت‌شده</span></div>
+  <div class="stat"><strong id="cats">۰</strong><span>دسته‌بندی</span></div>
+  <div class="stat"><strong>ندوشن</strong><span>میراث زبانی ما</span></div>
+ </section>
+ <section id="listSection">
+  <div class="toolbar"><h3>واژه‌های گنجینه</h3><select id="category"><option value="">همه دسته‌ها</option></select></div>
+  <div class="grid" id="wordList"></div>
+ </section>
+ <section class="panel" id="addPanel">
+  <h3 id="formTitle">افزودن واژه تازه</h3>
+  <form id="wordForm">
+   <div class="formgrid">
+    <div class="field"><label for="w">واژه ندوشنی *</label><input id="w" required maxlength="80" placeholder="مثلاً واژه"></div>
+    <div class="field"><label for="m">معنی فارسی *</label><input id="m" required maxlength="180" placeholder="معنی واژه"></div>
+    <div class="field"><label for="pron">تلفظ (اختیاری)</label><input id="pron" maxlength="100" placeholder="راهنمای تلفظ"></div>
+    <div class="field"><label for="cat">دسته‌بندی</label><input id="cat" maxlength="60" placeholder="مثلاً طبیعت، خانه، خوراک"></div>
+    <div class="field full"><label for="example">مثال در جمله (اختیاری)</label><textarea id="example" maxlength="500" placeholder="یک جمله به گویش ندوشنی و/یا ترجمه آن"></textarea></div>
+    <div class="field full"><label for="note">یادداشت و منبع (اختیاری)</label><textarea id="note" maxlength="500" placeholder="گوینده، محله، کتاب یا توضیح تکمیلی"></textarea></div>
+   </div>
+   <div class="actions"><button class="primary" type="submit">ذخیره واژه</button><button class="secondary" type="button" id="cancelEdit">انصراف</button></div>
+  </form>
+  <p class="notice">واژه‌ها در حافظه همین مرورگر ذخیره می‌شوند. برای انتشار عمومی و همگام‌سازی بین کاربران، بعداً باید سایت را به یک پایگاه داده و سرویس میزبانی وصل کنیم.</p>
+ </section>
+ <section class="panel" id="managePanel">
+  <h3>مدیریت واژه‌نامه</h3>
+  <p>برای نگهداری از واژه‌هایت، هر چند وقت یک‌بار خروجی پشتیبان بگیر. فایل JSON را می‌توانی دوباره وارد کنی.</p>
+  <div class="actions"><button class="primary" id="exportBtn">دریافت پشتیبان JSON</button><label class="btn secondary" for="importFile">واردکردن پشتیبان</label><input id="importFile" type="file" accept=".json,application/json" hidden><button class="secondary" id="csvBtn">خروجی CSV</button></div>
+  <p class="notice">این نسخه نمونه، حساب کاربری و فضای ابری ندارد؛ اطلاعات فقط روی همین دستگاه و مرورگر می‌ماند. واژه‌های نمونه واقعی یا تأییدشده نیستند و برای شروع باید با داده‌های معتبر خودت جایگزین شوند.</p>
+ </section>
+</main>
+<footer>واژه‌نامه ندوشن · برای ثبت و زنده نگه‌داشتن گویش محلی</footer>
+<div class="modal" id="detailModal"><div class="modalbox"><button class="close" id="closeModal">بستن ✕</button><div id="detail"></div></div></div>
+<script>
+const KEY='nadushan_dictionary_v1';
+let words=JSON.parse(localStorage.getItem(KEY)||'[]'), editing=null;
+const $=id=>document.getElementById(id);
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+function save(){localStorage.setItem(KEY,JSON.stringify(words));render()}
+function escapeHTML(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function show(panel){['addPanel','managePanel'].forEach(id=>$(id).classList.toggle('show',id===panel));$('listSection').style.display=panel?'none':'block';['homeBtn','addBtn','manageBtn'].forEach(id=>$(id).classList.remove('active'));$(panel==='addPanel'?'addBtn':panel==='managePanel'?'manageBtn':'homeBtn').classList.add('active')}
+function render(){
+ const q=$('search').value.trim().toLocaleLowerCase('fa'),cat=$('category').value;
+ const cats=[...new Set(words.map(x=>x.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fa'));
+ $('category').innerHTML='<option value="">همه دسته‌ها</option>'+cats.map(c=>`<option>${escapeHTML(c)}</option>`).join('');
+ $('category').value=cat;
+ $('count').textContent=fa(words.length);$('cats').textContent=fa(cats.length);
+ const found=words.filter(x=>(!cat||x.category===cat)&&(!q||[x.word,x.meaning,x.pronunciation,x.example,x.category].join(' ').toLocaleLowerCase('fa').includes(q)));
+ $('wordList').innerHTML=found.length?found.map(x=>`<article class="word" data-id="${x.id}"><h4>${escapeHTML(x.word)}</h4><p class="meaning">${escapeHTML(x.meaning)}</p><div class="meta">${x.category?`<span class="chip">${escapeHTML(x.category)}</span>`:''}${x.pronunciation?`<span class="chip">تلفظ: ${escapeHTML(x.pronunciation)}</span>`:''}</div></article>`).join(''):'<div class="empty">واژه‌ای پیدا نشد. می‌توانی آن را از بخش «افزودن واژه» ثبت کنی.</div>';
+}
+function resetForm(){$('wordForm').reset();editing=null;$('formTitle').textContent='افزودن واژه تازه';show(null)}
+function editWord(id){const x=words.find(w=>w.id===id);if(!x)return;editing=id;show('addPanel');$('formTitle').textContent='ویرایش واژه';$('w').value=x.word;$('m').value=x.meaning;$('pron').value=x.pronunciation||'';$('cat').value=x.category||'';$('example').value=x.example||'';$('note').value=x.note||''}
+$('wordForm').addEventListener('submit',e=>{e.preventDefault();const item={id:editing||crypto.randomUUID(),word:$('w').value.trim(),meaning:$('m').value.trim(),pronunciation:$('pron').value.trim(),category:$('cat').value.trim(),example:$('example').value.trim(),note:$('note').value.trim()};if(editing)words=words.map(x=>x.id===editing?item:x);else words.unshift(item);save();resetForm()});
+$('wordList').addEventListener('click',e=>{const card=e.target.closest('.word');if(!card)return;const x=words.find(w=>w.id===card.dataset.id);$('detail').innerHTML=`<h2>${escapeHTML(x.word)}</h2><p><b>معنی:</b> ${escapeHTML(x.meaning)}</p>${x.pronunciation?`<p><b>تلفظ:</b> ${escapeHTML(x.pronunciation)}</p>`:''}${x.category?`<p><b>دسته:</b> ${escapeHTML(x.category)}</p>`:''}${x.example?`<p><b>مثال:</b><br>${escapeHTML(x.example)}</p>`:''}${x.note?`<p><b>یادداشت و منبع:</b><br>${escapeHTML(x.note)}</p>`:''}<div class="actions"><button class="secondary" id="editCurrent">ویرایش</button><button class="danger" id="deleteCurrent">حذف</button></div>`;$('detailModal').classList.add('show');$('editCurrent').onclick=()=>{$('detailModal').classList.remove('show');editWord(x.id)};$('deleteCurrent').onclick=()=>{if(confirm('این واژه حذف شود؟')){words=words.filter(w=>w.id!==x.id);save();$('detailModal').classList.remove('show')}}});
+$('homeBtn').onclick=()=>show(null);$('addBtn').onclick=()=>{editing=null;$('wordForm').reset();$('formTitle').textContent='افزودن واژه تازه';show('addPanel')};$('manageBtn').onclick=()=>show('managePanel');$('cancelEdit').onclick=resetForm;
+$('search').addEventListener('input',render);$('searchBtn').onclick=render;$('category').onchange=render;$('closeModal').onclick=()=>$('detailModal').classList.remove('show');
+$('exportBtn').onclick=()=>download('nadushan-words.json',JSON.stringify(words,null,2),'application/json');
+$('csvBtn').onclick=()=>{const cols=['word','meaning','pronunciation','category','example','note'];const csv=[cols.join(','),...words.map(x=>cols.map(k=>'"'+String(x[k]||'').replace(/"/g,'""')+'"').join(','))].join('\n');download('nadushan-words.csv','\ufeff'+csv,'text/csv;charset=utf-8')};
+function download(name,data,type){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const incoming=JSON.parse(await f.text());if(!Array.isArray(incoming)||incoming.some(x=>!x.word||!x.meaning))throw Error();if(confirm(`${incoming.length} واژه وارد شود؟ واژه‌های فعلی حفظ می‌شوند.`)){const ids=new Set(words.map(x=>x.id));words=[...incoming.map(x=>({...x,id:ids.has(x.id)?crypto.randomUUID():(x.id||crypto.randomUUID())})),...words];save();alert('واژه‌ها وارد شدند.')}}catch{alert('فایل معتبر نیست یا ساختار آن درست نیست.')}e.target.value=''};
+render();
+</script>
+</body>
+</html>
